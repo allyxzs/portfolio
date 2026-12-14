@@ -4,7 +4,7 @@
 
 ![Página inicial com escultura de linhas](docs/home.jpg)
 
-Um passeio por seis projetos meus, de um agente de cálculo a uma aventura escolar em pixel art. A abertura traz uma escultura que muda de perspectiva com o movimento do ponteiro.
+Um passeio por 14 projetos meus, de um agente de cálculo a uma aventura escolar em pixel art. A abertura traz uma escultura que muda de perspectiva com o movimento do ponteiro.
 
 ## Em movimento
 
@@ -18,19 +18,22 @@ Use o botão ao lado da legenda para pausar ou retomar a escultura. Se o sistema
 
 ## Projetos
 
-![Seleção de projetos no computador](docs/projects.png)
+![Seleção de projetos no computador](docs/gallery.jpg)
 
 | Categoria | Repositórios |
 | --- | --- |
 | Agentes | [RepoDNA](https://github.com/allyxzs/ara429) · [ARA 303](https://github.com/allyxzs/ara303) · [ARA 27](https://github.com/allyxzs/ara27) |
 | Ferramentas | [Sunny](https://github.com/allyxzs/sunny) · [LeakGuard](https://github.com/allyxzs/leakguard) |
 | Jogos | [Joyce](https://github.com/allyxzs/joyce) |
+| Astronomia | [Saty](https://github.com/allyxzs/saty) · [Moony](https://github.com/allyxzs/moony) |
+| Áudio e organização | [Cadência](https://github.com/allyxzs/cadencia) · [Faro](https://github.com/allyxzs/faro) · [Pulso](https://github.com/allyxzs/pulso) · [Clipboard Ninja](https://github.com/allyxzs/clipboard-ninja) |
+| Revisão de código | [Regressa](https://github.com/allyxzs/ara432) · [Sentinel HUD](https://github.com/allyxzs/sentinelhud) |
 
-Cada linha é um link para o código. Use Tab para navegar, Enter para abrir um projeto e o filtro **Todos** para restaurar a lista.
+Alterne entre capas ilustradas e **Lista compacta**. Combine categoria e busca por nome, descrição ou repositório. A pesquisa aceita `cadencia` sem acento. Cada projeto é um link para o código. Use Tab para navegar, Enter para abrir um projeto e o filtro **Todos** para restaurar a lista.
 
 ## No celular
 
-<img src="docs/mobile.png" alt="Página inicial em tela de 390 pixels" width="290">
+<img src="docs/mobile.jpg" alt="Galeria em tela de 390 pixels" width="290">
 
 Até 760 px, a escultura passa para baixo da apresentação e a descrição de cada projeto ocupa uma nova linha.
 

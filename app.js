@@ -1,4 +1,12 @@
 const projects = [
+  ['Saty','saty','Astronomia','Explore os anéis de Saturno e veja como as estações mudam a perspectiva.'],
+  ['Cadência','cadencia','Ferramentas','Visualize as pausas da sua gravação e ouça os cortes antes de exportar.'],
+  ['Regressa','ara432','Agentes','O ARA 432 transforma alterações no Git em cenários de teste priorizados.'],
+  ['Moony','moony','Astronomia','Acompanhe as fases da Lua e registre observações do céu.'],
+  ['Faro','faro','Ferramentas','Encontre arquivos duplicados e fotos parecidas no computador.'],
+  ['Pulso','pulso','Ferramentas','Organize assinaturas e acompanhe cobranças mensais e anuais.'],
+  ['Sentinel HUD','sentinelhud','Ferramentas','Monitore Git, dependências e alertas de credenciais em um painel.'],
+  ['Clipboard Ninja','clipboard-ninja','Ferramentas','Busque textos e imagens no histórico da área de transferência do Linux.'],
   ['RepoDNA','ara429','Agentes','Mapeia a arquitetura e as dependências de um repositório.'],
   ['Sunny','sunny','Ferramentas','Um explorador de arquivos inspirado no Sol.'],
   ['Joyce','joyce','Jogos','Uma aventura escolar em pixel art com missões e minijogos.'],
@@ -9,21 +17,68 @@ const projects = [
 const list = document.querySelector('#list')
 const filters = document.querySelector('#filters')
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
-for (const category of ['Todos', ...new Set(projects.map(p=>p[2]))]) {
-  const button = document.createElement('button')
-  button.textContent = category
+const search = document.querySelector('input')
+const layout = document.querySelector('#layout')
+const count = document.querySelector('output')
+const normalize = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+let category = 'Todos'
+document.querySelector('#total').textContent = projects.length
+
+// Each poster uses the same ink and a different geometric motif.
+const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('')
+const covers = {
+  saty: '<circle r="54" fill="currentColor"/>'+repeat(9,i=>`<ellipse rx="${76+i*5}" ry="${13+i*1.4}" transform="rotate(-21)" stroke="var(--bg)" stroke-width="4"/><ellipse rx="${76+i*5}" ry="${13+i*1.4}" transform="rotate(-21)"/>`),
+  cadencia: repeat(65,i=>{const h=4+Math.abs(Math.cos(i*.125)*Math.sin(i*.37))*60;return `<path stroke-width="3" d="M${i*4-128} -${h}v${2*h}"/>`}),
+  ara432: repeat(10,i=>`<path stroke-width="4" d="M${i*13-87} -50l45 50-45 50"/>`),
+  moony: repeat(7,i=>`<circle cx="${i*21-63}" r="50" fill="var(--bg)"/>`),
+  faro: repeat(14,i=>`<circle cx="${i*7-46}" r="55"/>`),
+  pulso: repeat(12,i=>`<path d="M-130 ${i*4-22}h78l18 -35 32 74 29 -64 15 25h88"/>`),
+  sentinelhud: repeat(13,i=>`<ellipse rx="105" ry="${i*5}"/>`),
+  'clipboard-ninja': repeat(12,i=>`<rect x="${i*9-90}" y="${i*3-60}" width="80" height="90" fill="var(--bg)"/>`),
+  ara429: repeat(28,i=>`<ellipse cx="${i*8-108}" cy="${28*Math.sin(i*.27)}" rx="14" ry="34"/>`),
+  sunny: repeat(48,i=>`<path stroke-width="3" transform="rotate(${i*7.5})" d="M0 30v36"/>`),
+  joyce: '<path fill="currentColor" d="M0 55l-70-70v-26h16v-14h35v15h38v-15h35v14h16v26Z"/>',
+  leakguard: repeat(11,i=>`<path transform="scale(${1-i*.075})" d="M0 -60L60 -40Q60 35 0 65Q-60 35 -60 -40Z"/>`),
+  ara303: repeat(18,i=>`<ellipse rx="66" ry="32" transform="rotate(${i*10})"/>`),
+  ara27: repeat(9,i=>`<rect x="-90" y="-48" width="180" height="96" rx="48" transform="scale(${1-i*.09})"/>`)
+}
+function render(){
+  const query=normalize(search.value.trim())
+  const visible=projects.filter(p=>(category==='Todos'||p[2]===category)&&normalize(p.join(' ')).includes(query))
+  count.textContent=visible.length+' de '+projects.length
+  list.innerHTML=visible.map(p=>{
+    const [name,slug,type,description]=p
+    const number=String(projects.indexOf(p)+1).padStart(2,'0')
+    return `<a class="card" href="https://github.com/allyxzs/${slug}">
+      <div class="poster"><svg viewBox="-160 -80 320 160" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">${covers[slug]||covers.sunny}</svg></div>
+      <small>${number} / ${type}</small>
+      <h3>${name}<svg width="22" height="22" aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 18L17 3M3 3H17V17"/></svg></h3>
+      <div>${description}</div></a>`
+  }).join('') || '<div>Nenhum projeto encontrado. <button id="reset">Limpar filtros</button></div>'
+  if(!visible.length) document.querySelector('#reset').onclick=()=>{
+    search.value=''
+    filters.firstChild.click()
+    search.focus()
+  }
+  if(!reduced && window.gsap) gsap.from('.card',{y:12,opacity:0,stagger:.018,duration:.25})
+  window.ScrollTrigger?.refresh()
+}
+for(const type of ['Todos', ...new Set(projects.map(p=>p[2]))]){
+  const button=document.createElement('button')
+  button.textContent=type
   filters.append(button)
-  button.onclick = () => {
-    for (const el of filters.children) el.setAttribute('aria-pressed',el===button)
-    list.innerHTML = projects.map(([name,slug,type,description],i) =>
-      category==='Todos'||category===type ?
-      `<a class="row" href="https://github.com/allyxzs/${slug}"><div class="num">0${i+1}</div><b>${name}</b><em>${description}</em><strong><svg aria-hidden="true" width=".85em" height=".85em" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 18L17 3M3 3H17V17"/></svg></strong></a>` : '').join('')
-    if (!reduced && window.gsap) gsap.from('.row',{y:16,opacity:0,stagger:.04,duration:.35})
-    window.ScrollTrigger?.refresh()
+  button.onclick=()=>{
+    category=type
+    for(const el of filters.children) el.setAttribute('aria-pressed',el===button)
+    render()
   }
 }
+search.oninput=render
+layout.onclick=()=>{
+  layout.setAttribute('aria-pressed',list.classList.toggle('compact'))
+  window.ScrollTrigger?.refresh()
+}
 filters.firstChild.click()
-
 // Project a trefoil onto the canvas. Paint the nearest rings last.
 const canvas = document.querySelector('canvas')
 const ctx = canvas.getContext('2d')
