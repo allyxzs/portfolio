@@ -4,7 +4,7 @@
 
 ![Página inicial com escultura de linhas](docs/home.jpg)
 
-Um passeio por 14 projetos meus, de um agente de cálculo a uma aventura escolar em pixel art. A abertura traz uma escultura que muda de perspectiva com o movimento do ponteiro.
+Um passeio por 26 projetos meus, de um agente de cálculo a uma aventura escolar em pixel art. A abertura traz uma escultura que muda de perspectiva com o movimento do ponteiro.
 
 ## Em movimento
 
@@ -24,6 +24,9 @@ Use o botão ao lado da legenda para pausar ou retomar a escultura. Se o sistema
 | --- | --- |
 | Agentes | [RepoDNA](https://github.com/allyxzs/ara429) · [ARA 303](https://github.com/allyxzs/ara303) · [ARA 27](https://github.com/allyxzs/ara27) |
 | Ferramentas | [Sunny](https://github.com/allyxzs/sunny) · [LeakGuard](https://github.com/allyxzs/leakguard) |
+| Astronomia | [Mary](https://github.com/allyxzs/mary) · [Jupy](https://github.com/allyxzs/jupy) · [Veny](https://github.com/allyxzs/veny) · [Nepty](https://github.com/allyxzs/nepty) · [Ury](https://github.com/allyxzs/ury) |
+| Ferramentas | [Tarja](https://github.com/allyxzs/tarja) · [Earthy](https://github.com/allyxzs/earthy) · [Lápida](https://github.com/allyxzs/lapida) · [Torna](https://github.com/allyxzs/torna) · [Molde](https://github.com/allyxzs/molde) |
+| Agentes | [TrendLab](https://github.com/allyxzs/ara309) · [CountLab](https://github.com/allyxzs/ara306) |
 | Jogos | [Joyce](https://github.com/allyxzs/joyce) |
 | Astronomia | [Saty](https://github.com/allyxzs/saty) · [Moony](https://github.com/allyxzs/moony) |
 | Áudio e organização | [Cadência](https://github.com/allyxzs/cadencia) · [Faro](https://github.com/allyxzs/faro) · [Pulso](https://github.com/allyxzs/pulso) · [Clipboard Ninja](https://github.com/allyxzs/clipboard-ninja) |

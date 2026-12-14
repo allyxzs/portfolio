@@ -1,4 +1,17 @@
 const projects = [
+  ["Mary", "mary", "Astronomia", "Descubra quanto tempo um sinal leva para chegar a Marte."],
+  ["Tarja", "tarja", "Ferramentas", "Remova informações sensíveis de PDFs e confira o resultado exportado."],
+  ["TrendLab", "ara309", "Agentes", "Explore tendências em séries temporais com o ARA 309, desenvolvido em Go."],
+  ["Earthy", "earthy", "Ferramentas", "Registre encontros com a natureza em um diário de campo pessoal."],
+  ["Jupy", "jupy", "Astronomia", "Simule as órbitas das quatro grandes luas de Júpiter."],
+  ["Lápida", "lapida", "Ferramentas", "Limpe e padronize dados de arquivos CSV localmente."],
+  ["Veny", "veny", "Astronomia", "Compare a força da gravidade em Vênus e em outros mundos."],
+  ["CountLab", "ara306", "Agentes", "Resolva problemas de combinatória e probabilidade discreta com o ARA 306."],
+  ["Torna", "torna", "Ferramentas", "Teste a restauração de backups ZIP e verifique a integridade de cada arquivo."],
+  ["Nepty", "nepty", "Astronomia", "Investigue a órbita retrógrada de Tritão ao redor de Netuno."],
+  ["Molde", "molde", "Ferramentas", "Defina regras para gerar tabelas com dados fictícios reproduzíveis."],
+  ["Ury", "ury", "Astronomia", "Percorra o ano de Urano e observe como a inclinação do planeta afeta as estações."],
+
   ['Saty','saty','Astronomia','Explore os anéis de Saturno e veja como as estações mudam a perspectiva.'],
   ['Cadência','cadencia','Ferramentas','Visualize as pausas da sua gravação e ouça os cortes antes de exportar.'],
   ['Regressa','ara432','Agentes','O ARA 432 transforma alterações no Git em cenários de teste priorizados.'],
@@ -27,6 +40,18 @@ document.querySelector('#total').textContent = projects.length
 // Each poster uses the same ink and a different geometric motif.
 const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('')
 const covers = {
+  mary: '<circle cx="-94" r="15" fill="currentColor"/><circle cx="88" r="44"/>'+repeat(7,i=>`<path d="M${i*15-71} -34q30 34 0 68"/>`),
+  tarja: repeat(7,i=>`<rect x="-102" y="${i*17-56}" width="${[155,204,178,135,190,204,112][i]}" height="10" fill="${i%3?'currentColor':'none'}"/>`),
+  ara309: repeat(12,i=>`<path transform="translate(0 ${i*4-22})" d="M-120 42l45-42 32 24 54-53 34 30 69-48"/>`),
+  earthy: repeat(16,i=>`<ellipse rx="${i*2+1}" ry="63" transform="rotate(45)"/>`),
+  jupy: '<circle r="30" fill="currentColor"/>'+repeat(4,i=>`<ellipse rx="${48+i*25}" ry="${34+i*10}"/><circle cx="${(48+i*25)*(i%2?1:-1)}" r="6" fill="currentColor"/>`),
+  lapida: repeat(6,i=>`<rect width="82" height="82" transform="rotate(45)" x="${-41+i*7}" y="${-41-i*7}" fill="var(--bg)"/>`),
+  veny: repeat(14,i=>`<path d="M-124 ${i*5-52}q124 ${170-i*9} 248 0"/>`)+'<circle cy="-30" r="21" fill="currentColor"/>',
+  ara306: repeat(7,i=>repeat(i+1,j=>`<circle cx="${(j-i/2)*32}" cy="${i*19-57}" r="7" fill="${j%2?'none':'currentColor'}"/>`)),
+  torna: repeat(10,i=>`<circle r="${18+i*5}" stroke-dasharray="75 25" pathLength="100" transform="rotate(${i*12})"/>`),
+  nepty: '<circle r="39" fill="currentColor"/><circle cx="98" cy="-49" r="10"/>'+repeat(7,i=>`<ellipse rx="${70+i*7}" ry="48" transform="rotate(-25)"/>`),
+  molde: repeat(40,i=>`<rect x="${i%8*24-94}" y="${Math.floor(i/8)*24-58}" width="20" height="20" fill="${i%5?'none':'currentColor'}"/>`),
+  ury: repeat(15,i=>`<ellipse rx="${i*4+2}" ry="60" transform="rotate(12)"/>`)+ '<path d="M-105 -22L105 22" stroke-width="4"/>',
   saty: '<circle r="54" fill="currentColor"/>'+repeat(9,i=>`<ellipse rx="${76+i*5}" ry="${13+i*1.4}" transform="rotate(-21)" stroke="var(--bg)" stroke-width="4"/><ellipse rx="${76+i*5}" ry="${13+i*1.4}" transform="rotate(-21)"/>`),
   cadencia: repeat(65,i=>{const h=4+Math.abs(Math.cos(i*.125)*Math.sin(i*.37))*60;return `<path stroke-width="3" d="M${i*4-128} -${h}v${2*h}"/>`}),
   ara432: repeat(10,i=>`<path stroke-width="4" d="M${i*13-87} -50l45 50-45 50"/>`),
