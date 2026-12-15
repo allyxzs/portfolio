@@ -4,7 +4,11 @@
 
 ![Página inicial com escultura de linhas](docs/home.jpg)
 
-Um passeio por 26 projetos meus, de um agente de cálculo a uma aventura escolar em pixel art. A abertura traz uma escultura que muda de perspectiva com o movimento do ponteiro.
+Um passeio por 38 projetos meus, de um agente de cálculo a uma aventura escolar em pixel art. A abertura traz uma escultura que muda de perspectiva com o movimento do ponteiro.
+
+**English** · Choose EN in the header or open the site with `?lang=en`. Search all 38 projects in either language. Your filters and layout stay in place when switching languages.
+
+**Português** · Use PT ou EN no cabeçalho. A preferência fica salva neste navegador. Para compartilhar um idioma, use `?lang=pt` ou `?lang=en`.
 
 ## Em movimento
 
@@ -27,6 +31,9 @@ Use o botão ao lado da legenda para pausar ou retomar a escultura. Se o sistema
 | Astronomia | [Mary](https://github.com/allyxzs/mary) · [Jupy](https://github.com/allyxzs/jupy) · [Veny](https://github.com/allyxzs/veny) · [Nepty](https://github.com/allyxzs/nepty) · [Ury](https://github.com/allyxzs/ury) |
 | Ferramentas | [Tarja](https://github.com/allyxzs/tarja) · [Earthy](https://github.com/allyxzs/earthy) · [Lápida](https://github.com/allyxzs/lapida) · [Torna](https://github.com/allyxzs/torna) · [Molde](https://github.com/allyxzs/molde) |
 | Agentes | [TrendLab](https://github.com/allyxzs/ara309) · [CountLab](https://github.com/allyxzs/ara306) |
+| Novidades | [Mercy](https://github.com/allyxzs/mercy) · [Morvat 4](https://github.com/allyxzs/morvat-4) · [Constellation](https://github.com/allyxzs/ara1001) · [Optima](https://github.com/allyxzs/ara304) |
+| Novidades | [Pulse](https://github.com/allyxzs/ara426) · [ARA 300](https://github.com/allyxzs/ara300) · [ARA 301](https://github.com/allyxzs/ara301) · [ARA 424](https://github.com/allyxzs/ara424) |
+| Novidades | [Cloud Publisher](https://github.com/allyxzs/ara421) · [ARA 34](https://github.com/allyxzs/ara34) · [Nexo](https://github.com/allyxzs/ara225) · [ARA 427](https://github.com/allyxzs/ara427) |
 | Jogos | [Joyce](https://github.com/allyxzs/joyce) |
 | Astronomia | [Saty](https://github.com/allyxzs/saty) · [Moony](https://github.com/allyxzs/moony) |
 | Áudio e organização | [Cadência](https://github.com/allyxzs/cadencia) · [Faro](https://github.com/allyxzs/faro) · [Pulso](https://github.com/allyxzs/pulso) · [Clipboard Ninja](https://github.com/allyxzs/clipboard-ninja) |

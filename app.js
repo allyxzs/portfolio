@@ -1,31 +1,43 @@
+// Name, repository, category, Portuguese and English summaries
 const projects = [
-  ["Mary", "mary", "Astronomia", "Descubra quanto tempo um sinal leva para chegar a Marte."],
-  ["Tarja", "tarja", "Ferramentas", "Remova informações sensíveis de PDFs e confira o resultado exportado."],
-  ["TrendLab", "ara309", "Agentes", "Explore tendências em séries temporais com o ARA 309, desenvolvido em Go."],
-  ["Earthy", "earthy", "Ferramentas", "Registre encontros com a natureza em um diário de campo pessoal."],
-  ["Jupy", "jupy", "Astronomia", "Simule as órbitas das quatro grandes luas de Júpiter."],
-  ["Lápida", "lapida", "Ferramentas", "Limpe e padronize dados de arquivos CSV localmente."],
-  ["Veny", "veny", "Astronomia", "Compare a força da gravidade em Vênus e em outros mundos."],
-  ["CountLab", "ara306", "Agentes", "Resolva problemas de combinatória e probabilidade discreta com o ARA 306."],
-  ["Torna", "torna", "Ferramentas", "Teste a restauração de backups ZIP e verifique a integridade de cada arquivo."],
-  ["Nepty", "nepty", "Astronomia", "Investigue a órbita retrógrada de Tritão ao redor de Netuno."],
-  ["Molde", "molde", "Ferramentas", "Defina regras para gerar tabelas com dados fictícios reproduzíveis."],
-  ["Ury", "ury", "Astronomia", "Percorra o ano de Urano e observe como a inclinação do planeta afeta as estações."],
-
-  ['Saty','saty','Astronomia','Explore os anéis de Saturno e veja como as estações mudam a perspectiva.'],
-  ['Cadência','cadencia','Ferramentas','Visualize as pausas da sua gravação e ouça os cortes antes de exportar.'],
-  ['Regressa','ara432','Agentes','O ARA 432 transforma alterações no Git em cenários de teste priorizados.'],
-  ['Moony','moony','Astronomia','Acompanhe as fases da Lua e registre observações do céu.'],
-  ['Faro','faro','Ferramentas','Encontre arquivos duplicados e fotos parecidas no computador.'],
-  ['Pulso','pulso','Ferramentas','Organize assinaturas e acompanhe cobranças mensais e anuais.'],
-  ['Sentinel HUD','sentinelhud','Ferramentas','Monitore Git, dependências e alertas de credenciais em um painel.'],
-  ['Clipboard Ninja','clipboard-ninja','Ferramentas','Busque textos e imagens no histórico da área de transferência do Linux.'],
-  ['RepoDNA','ara429','Agentes','Mapeia a arquitetura e as dependências de um repositório.'],
-  ['Sunny','sunny','Ferramentas','Um explorador de arquivos inspirado no Sol.'],
-  ['Joyce','joyce','Jogos','Uma aventura escolar em pixel art com missões e minijogos.'],
-  ['LeakGuard','leakguard','Ferramentas','Identifica segredos que podem ter escapado para o código.'],
-  ['ARA 303','ara303','Agentes','Um agente de matemática dedicado ao cálculo.'],
-  ['ARA 27','ara27','Agentes','Bot para pesquisar e criar figurinhas pelo WhatsApp.']
+  ["Mercy", "mercy", "Astronomia", "Explore a órbita de Mercúrio, seu relógio planetário e seus extremos térmicos.", "Explore Mercury’s orbit, planetary clock and extreme temperatures."],
+  ["Morvat 4", "morvat-4", "Ferramentas", "Analise código Python legado em um painel local de auditoria estática.", "Inspect legacy Python code in a local static analysis dashboard."],
+  ["Constellation", "ara1001", "Agentes", "Reúna conversas de várias plataformas em uma única caixa de entrada.", "Bring conversations from multiple platforms into a single inbox."],
+  ["Optima", "ara304", "Agentes", "Visualize restrições e encontre a solução ótima de problemas lineares em duas variáveis.", "Plot constraints and find the best solution to two-variable linear programs."],
+  ["Pulse", "ara426", "Agentes", "Acompanhe a disponibilidade e a latência de sites e APIs ao longo do tempo.", "Track website and API uptime and latency over time."],
+  ["ARA 300", "ara300", "Agentes", "Resolva equações de primeiro e segundo grau passo a passo.", "Solve linear and quadratic equations step by step."],
+  ["ARA 301", "ara301", "Agentes", "Investigue conjuntos de dados com estatística descritiva e probabilidade.", "Explore datasets using descriptive statistics and probability."],
+  ["ARA 424", "ara424", "Agentes", "Compare fontes e argumentos a favor e contra uma alegação.", "Compare sources and weigh the evidence for and against a claim."],
+  ["Cloud Publisher", "ara421", "Agentes", "Valide a estrutura de um ZIP e publique o projeto no GitHub.", "Check a ZIP archive’s structure and publish the project to GitHub."],
+  ["ARA 34", "ara34", "Agentes", "Organize estudos de programação e hábitos enquanto acompanha F1 e futebol.", "Organize coding practice and habits alongside F1 and football."],
+  ["Nexo", "ara225", "Agentes", "Organize pendências por prazo e identifique o que vence hoje.", "Sort tasks by deadline and see what’s due today."],
+  ["ARA 427", "ara427", "Agentes", "Transforme uma lista longa de tarefas em um plano para o dia.", "Turn a long task list into a plan for the day."],
+  ["Mary", "mary", "Astronomia", "Descubra quanto tempo um sinal leva para chegar a Marte.", "Find out how long it takes a signal to reach Mars."],
+  ["Tarja", "tarja", "Ferramentas", "Remova informações sensíveis de PDFs e confira o resultado exportado.", "Remove sensitive information from PDFs and review the exported file."],
+  ["TrendLab", "ara309", "Agentes", "Explore tendências em séries temporais com o ARA 309, desenvolvido em Go.", "Explore time series trends with ARA 309, built in Go."],
+  ["Earthy", "earthy", "Ferramentas", "Registre encontros com a natureza em um diário de campo pessoal.", "Record encounters with nature in a personal field journal."],
+  ["Jupy", "jupy", "Astronomia", "Simule as órbitas das quatro grandes luas de Júpiter.", "Simulate the orbits of Jupiter’s four largest moons."],
+  ["Lápida", "lapida", "Ferramentas", "Limpe e padronize dados de arquivos CSV localmente.", "Clean and standardize CSV data locally."],
+  ["Veny", "veny", "Astronomia", "Compare a força da gravidade em Vênus e em outros mundos.", "Compare the pull of gravity on Venus and other worlds."],
+  ["CountLab", "ara306", "Agentes", "Resolva problemas de combinatória e probabilidade discreta com o ARA 306.", "Work through combinatorics and discrete probability with ARA 306."],
+  ["Torna", "torna", "Ferramentas", "Teste a restauração de backups ZIP e verifique a integridade de cada arquivo.", "Test ZIP backup recovery and check the integrity of each file."],
+  ["Nepty", "nepty", "Astronomia", "Investigue a órbita retrógrada de Tritão ao redor de Netuno.", "Investigate Triton’s retrograde orbit around Neptune."],
+  ["Molde", "molde", "Ferramentas", "Defina regras para gerar tabelas com dados fictícios reproduzíveis.", "Define rules to generate reproducible tables of synthetic data."],
+  ["Ury", "ury", "Astronomia", "Percorra o ano de Urano e observe como a inclinação do planeta afeta as estações.", "Travel through a year on Uranus and see how its tilt shapes the seasons."],
+  ["Saty", "saty", "Astronomia", "Explore os anéis de Saturno e veja como as estações mudam a perspectiva.", "Explore Saturn’s rings and watch the viewing angle shift with the seasons."],
+  ["Cadência", "cadencia", "Ferramentas", "Visualize as pausas da sua gravação e ouça os cortes antes de exportar.", "See the pauses in a recording and listen to your edits before exporting."],
+  ["Regressa", "ara432", "Agentes", "O ARA 432 transforma alterações no Git em cenários de teste priorizados.", "ARA 432 turns Git changes into prioritized test scenarios."],
+  ["Moony", "moony", "Astronomia", "Acompanhe as fases da Lua e registre observações do céu.", "Follow the phases of the Moon and log your observations."],
+  ["Faro", "faro", "Ferramentas", "Encontre arquivos duplicados e fotos parecidas no computador.", "Find duplicate files and visually similar photos on your computer."],
+  ["Pulso", "pulso", "Ferramentas", "Organize assinaturas e acompanhe cobranças mensais e anuais.", "Organize subscriptions and track monthly and annual bills."],
+  ["Sentinel HUD", "sentinelhud", "Ferramentas", "Monitore Git, dependências e alertas de credenciais em um painel.", "Monitor Git activity, dependencies and exposed credentials in one dashboard."],
+  ["Clipboard Ninja", "clipboard-ninja", "Ferramentas", "Busque textos e imagens no histórico da área de transferência do Linux.", "Search text and images in your Linux clipboard history."],
+  ["RepoDNA", "ara429", "Agentes", "Mapeia a arquitetura e as dependências de um repositório.", "Map the architecture and dependencies of a repository."],
+  ["Sunny", "sunny", "Ferramentas", "Um explorador de arquivos inspirado no Sol.", "Browse files in a Sun-inspired file explorer."],
+  ["Joyce", "joyce", "Jogos", "Uma aventura escolar em pixel art com missões e minijogos.", "Explore a pixel art school filled with quests, characters and minigames."],
+  ["LeakGuard", "leakguard", "Ferramentas", "Identifica segredos que podem ter escapado para o código.", "Spot secrets accidentally left in source code."],
+  ["ARA 303", "ara303", "Agentes", "Um agente de matemática dedicado ao cálculo.", "Explore calculus with a dedicated math agent."],
+  ["ARA 27", "ara27", "Agentes", "Bot para pesquisar e criar figurinhas pelo WhatsApp.", "Search for information and make stickers on WhatsApp."],
 ]
 const list = document.querySelector('#list')
 const filters = document.querySelector('#filters')
@@ -35,11 +47,74 @@ const layout = document.querySelector('#layout')
 const count = document.querySelector('output')
 const normalize = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
 let category = 'Todos'
-document.querySelector('#total').textContent = projects.length
+const labels={Todos:'All',Astronomia:'Astronomy',Ferramentas:'Tools',Agentes:'Agents',Jogos:'Games'}
+const toggle=document.querySelector('#lang')
+const url=new URL(location.href)
+let language=url.searchParams.get('lang')
+if(!['pt','en'].includes(language)){
+  try { language=localStorage.getItem('language') } catch {}
+}
+let english=language==='en'
+const label=type=>english?labels[type]:type
+const copy={
+  'nav a:first-child':'Projects','nav a:nth-child(2)':'About',
+  '.intro small':'<i></i> Software developer',
+  '.intro p':'I build tools for developers, AI agents and games for curious explorers.',
+  'figcaption':'Fig. 01 / Torus knot',
+  '#projetos small':'01 / Selected work','#projetos h2':'Projects<span>.</span>',
+  '#layout':'Compact list','#sobre small':'02 / About',
+  '#sobre h2':'Behind the code<span>.</span>',
+  '#sobre p':'I’m allyxzs. I like turning repetitive tasks into simple tools. In the ARA series, I explore how agents can help us understand code and solve math problems.',
+  '#sobre p+p':'I also code for fun. In Joyce, I traded the terminal for a school filled with characters, quests and minigames.',
+  'footer a':'Back to top ↑'
+}
+const translations=Object.entries(copy).map(([selector,en])=>{
+  const el=document.querySelector(selector)
+  return [el,el.innerHTML,en]
+})
+function applyLanguage(){
+  document.documentElement.lang=english?'en':'pt-BR'
+  document.title=english?'allyxzs — Software portfolio':'allyxzs — Portfólio de software'
+  for(const [el,pt,en] of translations) el.innerHTML=english?en:pt
+  document.querySelector('.intro .cta').textContent=(english?'View ':'Ver ')+projects.length+(english?' projects ↓':' projetos ↓')
+  document.querySelector('#sobre .cta').firstChild.nodeValue=english?'All repositories ':'Todos os repositórios '
+  document.querySelector('.mark').setAttribute('aria-label',english?'Home':'Início')
+  canvas.setAttribute('aria-label',english?'Abstract black line sculpture':'Escultura abstrata em linhas pretas')
+  search.placeholder=english?'Search projects…':'Buscar projetos…'
+  search.setAttribute('aria-label',search.placeholder)
+  toggle.textContent=english?'PT':'EN'
+  toggle.lang=english?'pt-BR':'en'
+  toggle.setAttribute('aria-label',english?'Mudar para português':'Switch to English')
+  for(const btn of filters.children) btn.textContent=label(btn.dataset.type)
+  render()
+}
+toggle.onclick=()=>{
+  english=!english
+  const lang=english?'en':'pt'
+  try {localStorage.setItem('language',lang)} catch {}
+  const current=new URL(location.href)
+  current.searchParams.set('lang',lang)
+  try {history.replaceState(null,'',current)} catch {}
+  applyLanguage()
+  control.setAttribute('aria-label',running?(english?'Pause animation':'Pausar animação'):(english?'Play animation':'Iniciar animação'))
+}
+
 
 // Each poster uses the same ink and a different geometric motif.
 const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('')
 const covers = {
+  mercy: '<circle r="29" fill="currentColor"/>'+repeat(8,i=>`<ellipse transform="rotate(-18)" rx="${55+9*i}" ry="${35+2*i}"/>`)+'<circle cx="111" cy="-41" r="9" fill="currentColor"/>',
+  'morvat-4': repeat(15,i=>`<path transform="translate(${i*9-63} 0)" d="M-42 50V-50L0 12L42 -50V50"/>`),
+  ara1001: repeat(12,i=>`<g transform="rotate(${30*i})"><circle cy="-60" r="6" fill="currentColor"/><path d="M0 -60L52 30H-52Z"/></g>`),
+  ara304: repeat(14,i=>`<path d="M-98 ${60-i*9}L${90-i*9} 60L95 -60Z"/>`),
+  ara426: repeat(8,i=>`<path transform="translate(0 ${i*4-14})" d="M-126 0H-52L-28 -50L0 50L24 -32L42 0H126"/>`),
+  ara300: repeat(17,i=>`<path d="M${-112+i*4} -61Q0 178 ${112-i*4} -61"/>`),
+  ara301: repeat(29,i=>`<rect x="${i*8-115}" y="${54-110*Math.exp(-((i-14)**2)/65)}" width="5" height="${110*Math.exp(-((i-14)**2)/65)}" fill="currentColor"/>`),
+  ara424: repeat(10,i=>`<g transform="scale(${1-i*.09})"><circle cx="-47" r="62"/><circle cx="47" r="62"/></g>`),
+  ara421: repeat(11,i=>`<path d="M-80 ${i*8-19}l80 -45 80 45"/>`),
+  ara34: repeat(14,i=>`<rect x="-100" y="-58" width="200" height="116" rx="45" transform="scale(${1-i*.052})"/>`),
+  ara225: repeat(19,i=>`<ellipse rx="105" ry="29" transform="rotate(${i*3-27})"/>`),
+  ara427: repeat(12,i=>`<path d="M${i*9-112} 0l42 48 83 -96"/>`),
   mary: '<circle cx="-94" r="15" fill="currentColor"/><circle cx="88" r="44"/>'+repeat(7,i=>`<path d="M${i*15-71} -34q30 34 0 68"/>`),
   tarja: repeat(7,i=>`<rect x="-102" y="${i*17-56}" width="${[155,204,178,135,190,204,112][i]}" height="10" fill="${i%3?'currentColor':'none'}"/>`),
   ara309: repeat(12,i=>`<path transform="translate(0 ${i*4-22})" d="M-120 42l45-42 32 24 54-53 34 30 69-48"/>`),
@@ -69,17 +144,17 @@ const covers = {
 }
 function render(){
   const query=normalize(search.value.trim())
-  const visible=projects.filter(p=>(category==='Todos'||p[2]===category)&&normalize(p.join(' ')).includes(query))
-  count.textContent=visible.length+' de '+projects.length
+  const visible=projects.filter(p=>(category==='Todos'||p[2]===category)&&normalize(p.join(' ')+' '+labels[p[2]]).includes(query))
+  count.textContent=visible.length+(english?' of ':' de ')+projects.length
   list.innerHTML=visible.map(p=>{
     const [name,slug,type,description]=p
     const number=String(projects.indexOf(p)+1).padStart(2,'0')
     return `<a class="card" href="https://github.com/allyxzs/${slug}">
       <div class="poster"><svg viewBox="-160 -80 320 160" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">${covers[slug]||covers.sunny}</svg></div>
-      <small>${number} / ${type}</small>
+      <small>${number} / ${label(type)}</small>
       <h3>${name}<svg width="22" height="22" aria-hidden="true" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 18L17 3M3 3H17V17"/></svg></h3>
-      <div>${description}</div></a>`
-  }).join('') || '<div>Nenhum projeto encontrado. <button id="reset">Limpar filtros</button></div>'
+      <div>${english?p[4]:description}</div></a>`
+  }).join('') || (english ? '<div>No matching projects. <button id="reset">Clear filters</button></div>' : '<div>Nenhum projeto encontrado. <button id="reset">Limpar filtros</button></div>')
   if(!visible.length) document.querySelector('#reset').onclick=()=>{
     search.value=''
     filters.firstChild.click()
@@ -90,7 +165,7 @@ function render(){
 }
 for(const type of ['Todos', ...new Set(projects.map(p=>p[2]))]){
   const button=document.createElement('button')
-  button.textContent=type
+  button.dataset.type=type
   filters.append(button)
   button.onclick=()=>{
     category=type
@@ -103,7 +178,7 @@ layout.onclick=()=>{
   layout.setAttribute('aria-pressed',list.classList.toggle('compact'))
   window.ScrollTrigger?.refresh()
 }
-filters.firstChild.click()
+filters.firstChild.setAttribute("aria-pressed","true")
 // Project a trefoil onto the canvas. Paint the nearest rings last.
 const canvas = document.querySelector('canvas')
 const ctx = canvas.getContext('2d')
@@ -142,11 +217,12 @@ canvas.onpointermove=e=>target=(e.offsetY/canvas.clientHeight-.5)*1.6
 canvas.onpointerleave=()=>target=0
 function update(){
   control.textContent=running?'II':'>'
-  control.setAttribute('aria-label',running?'Pausar animação':'Iniciar animação')
+  control.setAttribute('aria-label',running?(english?'Pause animation':'Pausar animação'):(english?'Play animation':'Iniciar animação'))
   if(running)requestAnimationFrame(frame)
 }
 control.onclick=()=>{running=!running;update()}
 draw()
+applyLanguage()
 update()
 if(!reduced && window.gsap && window.ScrollTrigger){
   gsap.registerPlugin(ScrollTrigger)

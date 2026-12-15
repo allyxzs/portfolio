@@ -71,3 +71,5 @@ input{flex-basis:100%}
 h3{font-size:30px}
 }
 body{overflow-x:clip}figure{overflow:clip}
+#lang{margin:0;font: bold 14px monospace;padding:10px 12px;border-radius:8px}
+@media(max-width:420px){nav{gap:3vw;font-size:14px}.mark svg{width:30px}#lang{padding:9px}}
